@@ -1,0 +1,17 @@
+{
+  "snapshot_date": "2026-12-13",
+  "privacy_note": "Aggregate anonymized topic counts only; raw user prompts, workspaces paths, and tool transcripts are excluded.",
+  "raw_prompt_rows": 9885,
+  "malformed_rows": 18,
+  "recent_window_analyzed": 400,
+  "outcome_rows": 6645,
+  "global_friction_topics": {
+    "token_or_quota_exhaustion": 21,
+    "hallucination_or_unverified_claim": 18,
+    "rule_drift_or_boundary_violation": 13,
+    "tool_or_script_error": 5,
+    "ai_slop_or_visual_drift": 4,
+    "over_clarification_or_hesitation": 2,
+    "loop_or_slow_convergence": 1
+  }
+}

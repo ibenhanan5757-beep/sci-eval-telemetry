@@ -1,0 +1,66 @@
+{
+  "dataset_version": "1.0",
+  "scope_note": "Five completed and publicly announced national competitions (2025-2026). Pending competitions are excluded to preserve originality embargoes. AI scores reflect final pre-submission LLM rubric evaluations normalized to 0-100; human scores reflect official jury score sheets.",
+  "pairs": [
+    {
+      "study_id": "navigation-2026",
+      "domain": "coastal_geomatics",
+      "cohort_type": "single_tier",
+      "ai_score_100": 77.0,
+      "human_score_100": 93.6,
+      "rank": 1,
+      "n_entries": 47,
+      "review_rounds": 2,
+      "outcome": "winner",
+      "note": "Highest originality score (95/100) across 47 teams."
+    },
+    {
+      "study_id": "spekta-14-2026",
+      "domain": "disaster_early_warning_lora",
+      "cohort_type": "single_tier",
+      "ai_score_100": 89.6,
+      "human_score_100": 91.0,
+      "rank": 1,
+      "n_entries": 30,
+      "review_rounds": 1,
+      "outcome": "winner",
+      "note": "Off-grid LoRa flood early-warning system; Rank 1 of 30 teams."
+    },
+    {
+      "study_id": "gebyar-bpi-2026",
+      "domain": "school_mental_health_protocol",
+      "cohort_type": "single_tier",
+      "ai_score_100": 81.5,
+      "human_score_100": 88.5,
+      "rank": 2,
+      "n_entries": 9,
+      "review_rounds": 4,
+      "outcome": "winner",
+      "note": "Guarded pipeline with 26 manifested sources and 44/44 verified claims."
+    },
+    {
+      "study_id": "betf-untirta-2026",
+      "domain": "coastal_renewable_cold_chain",
+      "cohort_type": "mixed_cohort",
+      "ai_score_100": 88.8,
+      "human_score_100": 74.2,
+      "rank": 32,
+      "n_entries": 121,
+      "review_rounds": 2,
+      "outcome": "non_finalist",
+      "note": "#1 of 12 high-school entries in mixed HS+university cohort; +14.6 pt AI optimism bias (Originality +25, Data +20)."
+    },
+    {
+      "study_id": "energy-voice-2026",
+      "domain": "marine_biodiesel_filtration",
+      "cohort_type": "mixed_cohort",
+      "ai_score_100": 81.3,
+      "human_score_100": 77.55,
+      "rank": 29,
+      "n_entries": 30,
+      "review_rounds": 5,
+      "outcome": "non_finalist",
+      "note": "Mixed HS+university Top-30 table; 60 manifest-verified sources."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="920" height="220">
+  <rect width="920" height="220" fill="#FAF9F6"/>
+  <text x="24" y="32" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#18181B">4-Stage Closed-Loop Agentic Science Architecture</text>
+  <text x="24" y="52" font-family="system-ui, sans-serif" font-size="12" fill="#52525B">Stage 4 closes the loop from post-run human outcomes, IDE friction telemetry, and stage gates back into workflow calibration</text>
+
+  <rect x="24" y="74" width="204" height="114" rx="4" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+  <text x="36" y="95" font-family="system-ui, sans-serif" font-size="10.5" font-weight="bold" fill="#52525B">STAGE 1 · ACQUISITION</text>
+  <text x="36" y="116" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#18181B">sci-lit-harvester</text>
+  <text x="36" y="138" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• Multi-DB search &amp; DOIs</text>
+  <text x="36" y="155" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• SHA-256 _manifest.json</text>
+  <text x="36" y="172" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• Page-exact PDF &amp; math</text>
+
+  <line x1="228" y1="131" x2="244" y2="131" stroke="#52525B" stroke-width="1.8"/>
+  <polygon points="244,126 252,131 244,136" fill="#52525B"/>
+
+  <rect x="254" y="74" width="204" height="114" rx="4" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+  <text x="266" y="95" font-family="system-ui, sans-serif" font-size="10.5" font-weight="bold" fill="#52525B">STAGE 2 · PROVENANCE</text>
+  <text x="266" y="116" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#18181B">sci-agent-guard</text>
+  <text x="266" y="138" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• JSONL trace forensics</text>
+  <text x="266" y="155" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• AB/BA &amp; STOP@k rollback</text>
+  <text x="266" y="172" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• FTS5 GoSkills &amp; prose</text>
+
+  <line x1="458" y1="131" x2="474" y2="131" stroke="#52525B" stroke-width="1.8"/>
+  <polygon points="474,126 482,131 474,136" fill="#52525B"/>
+
+  <rect x="484" y="74" width="204" height="114" rx="4" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+  <text x="496" y="95" font-family="system-ui, sans-serif" font-size="10.5" font-weight="bold" fill="#52525B">STAGE 3 · VISUAL PARITY</text>
+  <text x="496" y="116" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#18181B">rea-visual-verify</text>
+  <text x="496" y="138" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• SSIM, EdgeIoU, dE2000</text>
+  <text x="496" y="155" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• OCR claim subset parity</text>
+  <text x="496" y="172" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• Vector L0..L4 mutation gate</text>
+
+  <line x1="688" y1="131" x2="704" y2="131" stroke="#1D4ED8" stroke-width="1.8"/>
+  <polygon points="704,126 712,131 704,136" fill="#1D4ED8"/>
+
+  <rect x="714" y="74" width="184" height="114" rx="4" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="726" y="95" font-family="system-ui, sans-serif" font-size="10.5" font-weight="bold" fill="#1D4ED8">STAGE 4 · THIS REPO</text>
+  <text x="726" y="116" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#18181B">sci-eval-telemetry</text>
+  <text x="726" y="138" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• Stage-gate artifact audit</text>
+  <text x="726" y="155" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• Human-vs-LLM calibration</text>
+  <text x="726" y="172" font-family="system-ui, sans-serif" font-size="11" fill="#3F3F46">• IDE friction &amp; FTS5 memory</text>
+</svg>

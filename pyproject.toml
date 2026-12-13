@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sci-eval-telemetry"
+version = "1.0.0"
+description = "Deterministic stage-gate orchestration, cohort-stratified human-vs-LLM judge calibration, mutation-invariant guards, IDE friction telemetry, and SQLite FTS5 cross-workflow memory."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Benhanan El-Barqie", email = "ibenhanan5757@gmail.com" },
+]
+keywords = ["llm-evaluation", "judge-calibration", "scientific-workflows", "agent-telemetry", "reproducibility", "sqlite-fts5"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://ibenhanan5757-beep.github.io/"
+Repository = "https://github.com/ibenhanan5757-beep/sci-eval-telemetry"
+Issues = "https://github.com/ibenhanan5757-beep/sci-eval-telemetry/issues"
+
+[project.scripts]
+sci-eval = "sci_eval_telemetry.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
