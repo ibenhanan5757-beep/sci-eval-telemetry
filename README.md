@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/ibenhanan5757-beep/sci-eval-telemetry/actions/workflows/ci.yml/badge.svg)](https://github.com/ibenhanan5757-beep/sci-eval-telemetry/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-green.svg)](https://github.com/ibenhanan5757-beep/sci-eval-telemetry/releases/tag/v1.0.0)
 
 Deterministic stage-gate orchestration, cohort-stratified human-vs-LLM judge calibration, mutation-invariant safety checks, IDE friction telemetry, and SQLite FTS5 cross-workflow memory.
 
